@@ -69,13 +69,18 @@ Responsive Layout: Implemented a hybrid sidebar system—a persistent Sider on d
 ## ✨ Known Issues or Limitations
 
 State Persistence: Since there is no backend currently, all changes (like adding a product) are stored in memory and will be lost on page refresh.
+
 Mock Data: The application initializes with a set of mock data for demonstration purposes.
+
 Limited Search: The search functionality is currently basic and only matches exact names or simple substrings.
 
 
 ## ✨ What would be improved with more time
 
 Micro-animations: Enhancing the "WOW" factor with smooth transitions using libraries like Framer Motion.
+
 Automated Testing: Implementing Unit and Integration tests (using React Testing Library) to ensure reliability during future updates.
+
 Dark Mode Persistence: Saving the user's theme preference in localStorage so it persists across sessions.
+
 Authentication: Adding a secure login system (OAuth or JWT) to manage different user accounts.
